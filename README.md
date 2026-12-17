@@ -1,220 +1,88 @@
-<div align="center">
+<a href="https://salvatoredigenua.it/"><img src="./assets/salvatore-di-genua.png" width="100%" alt="Salvatore Di Genua · Senior Software Developer · Open my portfolio"></a>
 
-# Hi, I'm Salvatore Di Genua 👋
-
-### Senior Frontend Engineer · Angular Specialist · AI-Assisted Development
-
-<p>
-  <a href="https://salvatoredigenua.it/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-6366f1?style=for-the-badge&logo=angular&logoColor=white" alt="Visit portfolio" />
-  </a>
-  <a href="https://github.com/SalvatoreDiGenua">
-    <img src="https://img.shields.io/badge/GitHub-Profile-18181b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-  </a>
-  <a href="mailto:salvatoredigenua.developer@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact me by email" />
-  </a>
+<p align="center">
+  <a href="./README.it.md">Italiano</a> ·
+  <a href="https://salvatoredigenua.it/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/salvatore-di-genua-b664b716a">LinkedIn</a> ·
+  <a href="mailto:salvatoredigenua.developer@gmail.com">Email</a>
 </p>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=SalvatoreDiGenua&label=Profile%20views&color=6366f1&style=flat" alt="GitHub profile views" />
-  <img src="https://img.shields.io/github/followers/SalvatoreDiGenua?label=Followers&style=flat&color=06b6d4" alt="GitHub followers" />
-</p>
+I'm Salvatore, a senior software developer based in Montella, Italy. I've been building Angular applications and backend services since 2019. At SCAI Tecno I led the frontend team and mentored developers through code reviews.
 
-</div>
+## From client requests to code
 
----
+### [Orbyta Tech](https://salvatoredigenua.it/#orbyta) · 2025–present
+*Senior IT Consultant, Frontend & Application Architecture*
 
-## 👨‍💻 About me
+I work through each request with the client. We agree on the architectural changes and what to ship first. I then implement those decisions in Angular and connect the interface to backend services for real-time updates.
 
-I'm a **Senior Frontend Engineer and Angular Specialist** focused on building maintainable, scalable web applications and improving frontend development workflows.
+### [SCAI Tecno](https://salvatoredigenua.it/#scai) · 2023–2025
+*Senior Frontend Developer & Team Lead*
 
-My main expertise is **Angular, TypeScript and frontend architecture**, with a focus on Signals, standalone APIs, reactive state management, SSR and performance.
+My team worked on a debt collection application built with Angular micro frontends. Alongside code reviews, I introduced end-to-end tests with Cypress for the main workflows.
 
-I also use AI tools as part of my development workflow, while keeping architectural decisions, code review and testing under engineering control.
+### [ACCA Software](https://salvatoredigenua.it/#acca) · 2019–2023
+*Full Stack Developer*
 
-- 🔭 **Current role:** Senior IT Consultant - Frontend & Application Architecture at Orbyta Tech
-- ⚡ **Core stack:** Angular · TypeScript · Signals · RxJS · NgRx
-- 🧩 **Architecture:** Micro-Frontends · REST APIs · real-time applications
-- 🤝 **Leadership:** Technical mentoring · Code Review · Team Leadership
-- 🤖 **AI-assisted development:** Cursor · Antigravity · Claude Code · Codex · OpenCode · MCP
-- 🌱 **Currently studying:** Master in AI Engineering
-- 📍 **Based in:** Montella, Campania, Italy
+I built a Kanban board for usBIM.com so teammates could see changes without refreshing the page. I used Socket.IO for those updates, Angular and RxJS for the board, and Node.js, Express and MySQL for the API and data.
 
----
+## Personal projects
 
-## 🚀 What I'm building
+### [ngx-request-lock](https://github.com/SalvatoreDiGenua/ngx-request-lock-docs) &nbsp; [![npm version](https://img.shields.io/npm/v/ngx-request-lock?label=npm&color=8dffd4&labelColor=10241e)](https://www.npmjs.com/package/ngx-request-lock)
 
-I use GitHub to build projects, test new frontend approaches and share reusable solutions.
+One click starts two HTTP requests. The first finishes while the second is still running. Re-enable the button now and the user can submit twice.
 
-### 🅰️ Angular Boilerplate
+I wrote this Angular library to group requests under one `requestId`. In this example, the button stays locked until both requests finish.
 
-A reusable Angular starter that demonstrates modern Angular features in a real application.
+[![HTTP A finishes first. The button unlocks when HTTP B finishes.](./assets/request-lock.svg)](https://ngx-request-lock-docs.netlify.app/)
 
-The project stays aligned with current Angular releases and focuses on practical implementation rather than isolated examples.
+[Read the docs](https://ngx-request-lock-docs.netlify.app/) · [View the library source](https://github.com/SalvatoreDiGenua/ngx-request-lock-docs/tree/main/projects/ngx-request-lock)
 
-**Highlights**
+### [angular-boilerplate](https://github.com/SalvatoreDiGenua/angular-boilerplate)
 
-- ⚡ Signal-based architecture
-- 🧘 Zoneless change detection
-- 💧 SSR, hydration and incremental hydration
-- ⏳ `@defer` and deferred views
-- 🔄 `resource()` and `httpResource()`
-- 📝 Signal Forms
-- 💉 Modern dependency injection
-- 🌍 Italian / English i18n
-- 🔎 SSR-safe SEO
-- 🎨 Tailwind CSS
-- ♿ Accessibility-oriented defaults
-- 🧪 Vitest and ESLint
-- 🤖 AI-assisted development workflows
+I start new Angular projects from this repository. It includes server rendering and hydration, Italian and English translations, Signal Forms, Tailwind CSS and tests with Vitest.
 
-<p>
-  <a href="https://github.com/SalvatoreDiGenua/angular-boilerplate">
-    <img src="https://img.shields.io/badge/Repository-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Angular Boilerplate repository" />
-  </a>
-  <a href="https://stackblitz.com/fork/github/SalvatoreDiGenua/angular-boilerplate/tree/main?startScript=start&title=Angular%20Boilerplate">
-    <img src="https://img.shields.io/badge/Try%20it%20on%20StackBlitz-1389FD?style=for-the-badge&logo=stackblitz&logoColor=white" alt="Try Angular Boilerplate on StackBlitz" />
-  </a>
-</p>
+[Open in StackBlitz](https://stackblitz.com/fork/github/SalvatoreDiGenua/angular-boilerplate/tree/main?startScript=start&title=Angular%20Boilerplate)
 
----
+### [3D portfolio](https://github.com/SalvatoreDiGenua/portfolio)
 
-### 🔒 ngx-request-lock
+I built a PC you can assemble by scrolling. Each section adds a part, from the CPU to the case. I used Three.js for the hardware and GSAP to sync the assembly with the page.
 
-An Angular library for coordinating UI locking while HTTP requests are running.
+[Build the PC as you scroll](https://salvatoredigenua.it/)
 
-It uses **Signals**, `HttpContext` and functional interceptors to keep request-related UI state predictable and reusable.
+### [Agentic RAG Platform](https://salvatoredigenua.it/#agentic-rag) · In development
 
-<p>
-  <a href="https://github.com/SalvatoreDiGenua/ngx-request-lock-docs">
-    <img src="https://img.shields.io/badge/Repository-18181b?style=for-the-badge&logo=github&logoColor=white" alt="ngx-request-lock repository" />
-  </a>
-  <a href="https://ngx-request-lock-docs.netlify.app/">
-    <img src="https://img.shields.io/badge/Live%20documentation-0ea5e9?style=for-the-badge&logo=netlify&logoColor=white" alt="ngx-request-lock documentation" />
-  </a>
-</p>
+I'm comparing LangChain and LangGraph in Python using the same PDF search task. For each answer, I check whether the passages the assistant retrieves support what it says. I include the page number so readers can check the source.
 
----
+## Tools I use
 
-## 🧰 Tech stack
+![Angular, TypeScript, Node.js, MySQL, Cypress, Python, React and Tailwind CSS](https://skillicons.dev/icons?i=angular,ts,nodejs,mysql,cypress,python,react,tailwind&theme=dark)
 
-### Frontend
+<details>
+<summary>Frontend, APIs and testing</summary>
 
-<p>
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white" alt="RxJS" />
-  <img src="https://img.shields.io/badge/NgRx-BA2BD2?style=for-the-badge" alt="NgRx" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-</p>
+I use Angular Signals, RxJS and NgRx for state and data flow. I've worked with Angular Material, PrimeNG and DevExpress, as well as React and MUI. For real-time features I use Socket.IO or STOMP alongside REST APIs.
 
-### UI & Styling
+I write unit tests with Vitest or Jasmine and run end-to-end tests with Cypress.
 
-<p>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Angular_Material-757575?style=for-the-badge&logo=materialdesign&logoColor=white" alt="Angular Material" />
-  <img src="https://img.shields.io/badge/PrimeNG-06B6D4?style=for-the-badge" alt="PrimeNG" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-</p>
+</details>
 
-### Backend & Testing
+<details>
+<summary>How I use coding assistants</summary>
 
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=69D3A7" alt="Cypress" />
-</p>
+Before a refactor, I ask an assistant to find the affected code and draft tests. I review the diff and run the tests before merging. I use Codex, Claude Code, Cursor, OpenCode, Antigravity and GitHub Copilot, with custom skills and MCP servers for project context.
 
----
+</details>
 
-## 🤖 AI-assisted development
+<details>
+<summary>Education and languages</summary>
 
-AI is part of my development workflow, but it does not replace engineering decisions.
+I'm pursuing a master's in AI Engineering at eCampus Digital School (2025–present). I earned a bachelor's degree in Computer and Automation Engineering at eCampus Online University (2022–2024) and an IT specialist diploma at IISS Rinaldo D'Aquino in Montella (2014–2019).
 
-I use AI to speed up:
+Italian is my native language. My English is at B1 level.
 
-- code generation
-- refactoring
-- debugging
-- documentation
-- repository exploration
-- test generation
-- code review
-- repetitive development tasks
+</details>
 
-My current toolkit includes:
+## Get in touch
 
-**Cursor · Antigravity · Claude Code · OpenCode · MCP Servers · Custom Skills**
-
-I use these tools to reduce repetitive work while keeping architecture, readability, testing and maintainability as engineering responsibilities.
-
----
-
-## 🧠 Engineering interests
-
-I'm particularly interested in:
-
-- Modern Angular architecture
-- Signal-based applications
-- SSR, hydration and performance
-- Frontend architecture
-- Micro-Frontends
-- Developer Experience
-- AI-assisted development
-- MCP and agentic workflows
-- Reusable frontend libraries
-- Design systems
-- Testing and code quality
-
----
-
-## 🎓 Education
-
-- **Master in AI Engineering** - eCampus Digital School · 2025 - ongoing
-- **Bachelor's Degree in Computer and Automation Engineering** - eCampus Online University · 2022 - 2024
-- **IT Specialist Diploma** - IISS Rinaldo D'Aquino, Montella · 2014 - 2019
-
----
-
-## 🌍 Languages
-
-- 🇮🇹 Italian - Native
-- 🇬🇧 English - B1, improving
-
----
-
-## 🌐 Portfolio
-
-My portfolio brings together my professional experience, technical skills and personal projects.
-
-<p>
-  <a href="https://salvatoredigenua.it/">
-    <img src="https://img.shields.io/badge/Explore%20my%20portfolio-6366f1?style=for-the-badge&logo=angular&logoColor=white" alt="Explore my portfolio" />
-  </a>
-</p>
-
----
-
-## 📬 Get in touch
-
-Interested in Angular, frontend architecture, AI-assisted development or collaboration?
-
-You can reach me by email or LinkedIn.
-
-<p>
-  <a href="mailto:salvatoredigenua.developer@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Salvatore Di Genua" />
-  </a>
-  <a href="https://www.linkedin.com/in/salvatore-di-genua-b664b716a">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Salvatore Di Genua on LinkedIn" />
-  </a>
-  <a href="https://github.com/SalvatoreDiGenua">
-    <img src="https://img.shields.io/badge/GitHub-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Salvatore Di Genua GitHub profile" />
-  </a>
-</p>
-
-<div align="center">
-  <sub>Building frontend systems, exploring modern Angular and improving developer workflows one project at a time.</sub>
-</div>
+I'm open to senior software development roles and project collaborations. You can reach me at [salvatoredigenua.developer@gmail.com](mailto:salvatoredigenua.developer@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/salvatore-di-genua-b664b716a).

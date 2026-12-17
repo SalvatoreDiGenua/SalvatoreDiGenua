@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 164" width="760" height="164" role="img" aria-labelledby="title desc">
+  <title id="title">ngx-request-lock</title>
+  <desc id="desc">Two requests share the same lock. Request A completes first. The lock opens after request B.</desc>
+  <style>
+    text { font: 600 21px ui-monospace, monospace; fill: #f5f4ed }
+    .track { stroke: #274139; stroke-width: 2; fill: none }
+    .signal { stroke: #8dffd4; stroke-width: 5; stroke-linecap: round; fill: none }
+    .tick { fill: none; stroke: #090c10; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round }
+    @media (prefers-reduced-motion: no-preference) {
+      .signal { stroke-dasharray: 1; animation: send 3.6s linear both }
+      .short { animation-duration: 1.65s }
+      .done { animation: appear .18s 3.6s both }
+      .first { animation-delay: 1.65s }
+      .open { animation: appear .18s 3.85s both }
+      .closed { animation: hide .18s 3.85s both }
+    }
+    @keyframes send { from { stroke-dashoffset: 1 } to { stroke-dashoffset: 0 } }
+    @keyframes appear { from { opacity: 0 } to { opacity: 1 } }
+    @keyframes hide { from { opacity: 1 } to { opacity: 0 } }
+  </style>
+  <rect width="760" height="164" rx="14" fill="#090c10"/>
+  <g class="track">
+    <path d="M170 51H617L648 82H674M170 113H617L648 82"/>
+    <path stroke-dasharray="3 6" d="M367 22V142M596 22V142"/>
+  </g>
+  <text x="35" y="58">HTTP A</text>
+  <text x="35" y="120">HTTP B</text>
+  <path d="M170 51H367M170 113H596" stroke="#70a694" stroke-width="4"/>
+  <g fill="#8dffd4">
+    <circle cx="170" cy="51" r="6"/><circle cx="170" cy="113" r="6"/>
+    <path class="signal short" pathLength="1" d="M170 51H367"/>
+    <path class="signal" pathLength="1" d="M170 113H596"/>
+    <g class="done first" transform="translate(367 51)">
+      <circle r="14"/><path class="tick" d="M-6 0l4 4 8-8"/>
+    </g>
+    <g class="done" transform="translate(596 113)">
+      <circle r="14"/><path class="tick" d="M-6 0l4 4 8-8"/>
+    </g>
+  </g>
+  <g transform="translate(696 82)" stroke-width="4" stroke-linecap="round">
+    <g class="closed" opacity="0">
+      <path d="M-11-6v-8a11 11 0 0 1 22 0v8" stroke="#f5f4ed" fill="none"/>
+      <rect x="-18" y="-8" width="36" height="29" rx="5" fill="#f5f4ed"/>
+    </g>
+    <g class="open">
+      <path d="M-11-6v-12a11 11 0 0 1 22 0" stroke="#8dffd4" fill="none"/>
+      <rect x="-18" y="-8" width="36" height="29" rx="5" fill="#8dffd4"/>
+    </g>
+    <path d="M0 4v5" stroke="#090c10"/>
+  </g>
+</svg>
